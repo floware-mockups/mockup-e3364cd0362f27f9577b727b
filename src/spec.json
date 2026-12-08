@@ -1,0 +1,263 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici inventati, con confronto tra sedi e andamento nel tempo.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Consumi aggregati per mese e andamento delle principali sedi.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione mensile",
+          "value": "−4,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Sedi sotto soglia",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Edificio",
+        "Consumo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "01/03/2025",
+          "Palazzo Lumo",
+          "2.480 kWh",
+          "In soglia"
+        ],
+        [
+          "01/03/2025",
+          "Scuola Vela",
+          "3.120 kWh",
+          "In soglia"
+        ],
+        [
+          "01/03/2025",
+          "Biblioteca Nubi",
+          "1.760 kWh",
+          "Da verificare"
+        ],
+        [
+          "01/03/2025",
+          "Centro Riva",
+          "2.240 kWh",
+          "In soglia"
+        ],
+        [
+          "01/03/2025",
+          "Palestra Soli",
+          "2.890 kWh",
+          "Da verificare"
+        ],
+        [
+          "01/03/2025",
+          "Archivio Brina",
+          "1.540 kWh",
+          "In soglia"
+        ],
+        [
+          "01/03/2025",
+          "Sala Corallo",
+          "2.110 kWh",
+          "In soglia"
+        ],
+        [
+          "01/03/2025",
+          "Officina Mirto",
+          "2.280 kWh",
+          "In soglia"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Edificio",
+        "Consumo",
+        "Esito"
+      ]
+    },
+    {
+      "id": "edifici-monitorati",
+      "title": "Edifici monitorati",
+      "description": "Elenco delle sedi e dei relativi consumi dell'ultimo mese rilevato.",
+      "metrics": [
+        {
+          "label": "Edifici attivi",
+          "value": "8"
+        },
+        {
+          "label": "Consumo medio",
+          "value": "2.303 kWh"
+        },
+        {
+          "label": "In soglia",
+          "value": "6"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "2.480 kWh",
+          "In soglia"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "3.120 kWh",
+          "In soglia"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "1.760 kWh",
+          "Da verificare"
+        ],
+        [
+          "Centro Riva",
+          "Servizi",
+          "2.240 kWh",
+          "In soglia"
+        ],
+        [
+          "Palestra Soli",
+          "Sport",
+          "2.890 kWh",
+          "Da verificare"
+        ],
+        [
+          "Archivio Brina",
+          "Uffici",
+          "1.540 kWh",
+          "In soglia"
+        ],
+        [
+          "Sala Corallo",
+          "Cultura",
+          "2.110 kWh",
+          "In soglia"
+        ],
+        [
+          "Officina Mirto",
+          "Servizi",
+          "2.280 kWh",
+          "In soglia"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Esito"
+      ]
+    },
+    {
+      "id": "serie-storiche",
+      "title": "Serie storiche",
+      "description": "Rilevazioni mensili per individuare variazioni e possibili scostamenti.",
+      "metrics": [
+        {
+          "label": "Mesi disponibili",
+          "value": "6"
+        },
+        {
+          "label": "Consumo ultimo mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione da settembre",
+          "value": "−9,2%"
+        },
+        {
+          "label": "Rilevazioni registrate",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Edificio",
+        "Consumo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "01/10/2024",
+          "Palazzo Lumo",
+          "2.710 kWh",
+          "In soglia"
+        ],
+        [
+          "01/11/2024",
+          "Palazzo Lumo",
+          "2.650 kWh",
+          "In soglia"
+        ],
+        [
+          "01/12/2024",
+          "Palazzo Lumo",
+          "2.590 kWh",
+          "In soglia"
+        ],
+        [
+          "01/01/2025",
+          "Scuola Vela",
+          "3.340 kWh",
+          "Da verificare"
+        ],
+        [
+          "01/02/2025",
+          "Scuola Vela",
+          "3.210 kWh",
+          "In soglia"
+        ],
+        [
+          "01/03/2025",
+          "Scuola Vela",
+          "3.120 kWh",
+          "In soglia"
+        ],
+        [
+          "01/02/2025",
+          "Biblioteca Nubi",
+          "1.820 kWh",
+          "Da verificare"
+        ],
+        [
+          "01/03/2025",
+          "Biblioteca Nubi",
+          "1.760 kWh",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Edificio",
+        "Consumo",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
